@@ -1,0 +1,32 @@
+# Godot binary
+godot
+godot.zip
+
+# Godot build files
+.godot/
+.import/
+
+# Export templates
+/home/runner/workspace/.local/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment
+.env
+.venv
+
+# System
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+/tmp/
+
+# Replit
+.replit
+.upm/
+
